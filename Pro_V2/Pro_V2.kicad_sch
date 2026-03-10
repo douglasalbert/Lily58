@@ -9,6 +9,112 @@
 		(date "2024-07-19")
 	)
 	(lib_symbols
+	(symbol "HE_footprints:74HC4067"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC4067"
+			(at 0 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "74HC4067_0_1"
+			(pin power_in line (at -10.16 17.78 0) (length 2.54) (name "VCC") (number "24"))
+			(pin power_in line (at -10.16 -17.78 0) (length 2.54) (name "GND") (number "12"))
+			(pin bidirectional line (at 10.16 0 180) (length 2.54) (name "COM") (number "1"))
+			(pin input line (at -10.16 12.7 0) (length 2.54) (name "S0") (number "10"))
+			(pin input line (at -10.16 10.16 0) (length 2.54) (name "S1") (number "11"))
+			(pin input line (at -10.16 7.62 0) (length 2.54) (name "S2") (number "14"))
+			(pin input line (at -10.16 5.08 0) (length 2.54) (name "S3") (number "13"))
+			(pin input line (at -10.16 0 0) (length 2.54) (name "EN") (number "15"))
+		)
+	)
+	(symbol "HE_footprints:DRV5053"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DRV5053"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "DRV5053_0_1"
+			(pin power_in line
+				(at -5.08 2.54 0)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -2.54 0)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
 		(symbol "Connector:AudioJack4"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -16752,7 +16858,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16768,7 +16874,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 264.3124 0)
 			(effects
 				(font
@@ -16776,7 +16882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 264.16 0)
 			(effects
 				(font
@@ -16808,6 +16914,9 @@
 		(pin "2"
 			(uuid "816b7c55-4294-4e5b-9dd4-837e77bb11de")
 		)
+		(pin "3"
+			(uuid "358ad063-2598-48f8-80de-da008d2a7330")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -16817,76 +16926,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f480f27")
-		(property "Reference" "D30"
-			(at 57.912 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ff90e572-dafb-4c82-be66-40dd3c09e806")
-		)
-		(pin "2"
-			(uuid "c50bdd0c-c239-4f78-91a7-20b51c513e3a")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D30")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16902,7 +16947,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 264.3124 0)
 			(effects
 				(font
@@ -16910,7 +16955,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 264.16 0)
 			(effects
 				(font
@@ -16942,6 +16987,9 @@
 		(pin "2"
 			(uuid "f0050318-be72-44d7-87fc-10ed13bfd6ee")
 		)
+		(pin "3"
+			(uuid "8766ad24-0a0c-48ae-b908-bd799295b180")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -16951,76 +16999,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f482209")
-		(property "Reference" "D32"
-			(at 90.932 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "42412cca-a550-447a-b336-5f0c7c5a7d86")
-		)
-		(pin "2"
-			(uuid "23b6508c-e687-46cf-a4a8-13bf83c1c8ac")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D32")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17036,7 +17020,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 264.3124 0)
 			(effects
 				(font
@@ -17044,7 +17028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 264.16 0)
 			(effects
 				(font
@@ -17076,6 +17060,9 @@
 		(pin "2"
 			(uuid "b21d3588-9242-4e2e-b757-61e7d741cd04")
 		)
+		(pin "3"
+			(uuid "53cef55c-7ced-41a2-9321-a943e1c1ca4f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17085,76 +17072,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 72.39 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f482b2f")
-		(property "Reference" "D31"
-			(at 74.422 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef64ef76-f635-40f3-a341-595703c52be9")
-		)
-		(pin "2"
-			(uuid "2c720720-af41-4e25-ac2f-294e82d563f3")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D31")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17170,7 +17093,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 264.3124 0)
 			(effects
 				(font
@@ -17178,7 +17101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 264.16 0)
 			(effects
 				(font
@@ -17210,6 +17133,9 @@
 		(pin "2"
 			(uuid "d6f51f71-15f5-478a-a35f-997b8f5ff874")
 		)
+		(pin "3"
+			(uuid "6e90f512-1098-4c9f-9500-3f9db02ff89f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17219,76 +17145,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48602b")
-		(property "Reference" "D33"
-			(at 107.442 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3532c07b-807a-420a-9ac1-e67d80860312")
-		)
-		(pin "2"
-			(uuid "5c256e2f-c531-47c7-93b2-2d7e2a965ed4")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D33")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17304,7 +17166,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 264.3124 0)
 			(effects
 				(font
@@ -17312,7 +17174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 264.16 0)
 			(effects
 				(font
@@ -17344,6 +17206,9 @@
 		(pin "2"
 			(uuid "e1bbfabf-0ddd-4e58-8bb4-ba7d9b12fb92")
 		)
+		(pin "3"
+			(uuid "dc93c9d1-45e1-442f-8a3b-7f2e9717bb60")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17353,76 +17218,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f486037")
-		(property "Reference" "D35"
-			(at 140.462 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c4b1788-8f8f-44a1-8524-80cf6f7f71c7")
-		)
-		(pin "2"
-			(uuid "c99d8dee-d75b-4c1b-8981-d7b1f5db80fe")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D35")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 269.24 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17438,7 +17239,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 264.3124 0)
 			(effects
 				(font
@@ -17446,7 +17247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 264.16 0)
 			(effects
 				(font
@@ -17478,6 +17279,9 @@
 		(pin "2"
 			(uuid "f3857069-a076-402e-b650-6ebb4140855d")
 		)
+		(pin "3"
+			(uuid "a99feabd-1f86-4ef3-908b-fa096429e435")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17487,144 +17291,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 273.05 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f486043")
-		(property "Reference" "D34"
-			(at 123.952 271.8816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 274.193 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 273.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "619a10ca-e1c6-48c4-800c-d4e4d62b561e")
-		)
-		(pin "2"
-			(uuid "eb085457-b81f-4d26-a6a4-917f0eeb55a4")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D34")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48c9eb")
-		(property "Reference" "D37"
-			(at 74.422 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5805b610-d4c6-4b04-849d-892f984d22ed")
-		)
-		(pin "2"
-			(uuid "ddfba6cf-0883-4d66-94e5-a23a5c2125ef")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17640,7 +17316,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 283.3624 0)
 			(effects
 				(font
@@ -17648,7 +17324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 283.21 0)
 			(effects
 				(font
@@ -17680,6 +17356,9 @@
 		(pin "2"
 			(uuid "a6a04386-6f1d-474a-ad41-4c5eb00d1076")
 		)
+		(pin "3"
+			(uuid "0c576a87-8652-4f42-a42d-03d8fa4467f6")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17689,76 +17368,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48c9f7")
-		(property "Reference" "D38"
-			(at 90.932 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "11c47bb5-2ebf-455d-9d86-ebd6ec3890f5")
-		)
-		(pin "2"
-			(uuid "6fd6e636-b133-4bd0-9448-0fc7d803f626")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D38")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17774,7 +17389,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 283.3624 0)
 			(effects
 				(font
@@ -17782,7 +17397,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 283.21 0)
 			(effects
 				(font
@@ -17814,6 +17429,9 @@
 		(pin "2"
 			(uuid "c02a38db-d4fb-454e-b447-de76b972822e")
 		)
+		(pin "3"
+			(uuid "dae3735f-0a33-45c1-a308-967ae3bc114a")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17823,76 +17441,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48ca03")
-		(property "Reference" "D36"
-			(at 57.912 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ecd4c17-6ce5-4393-b8af-85a1a3638c15")
-		)
-		(pin "2"
-			(uuid "13a15202-6087-4e4d-8f4d-f236a0160197")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D36")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17908,7 +17462,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 283.3624 0)
 			(effects
 				(font
@@ -17916,7 +17470,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 283.21 0)
 			(effects
 				(font
@@ -17948,6 +17502,9 @@
 		(pin "2"
 			(uuid "da27c67e-e7a9-4444-a182-b47d00437833")
 		)
+		(pin "3"
+			(uuid "8fa6a5fe-1921-465c-ad2d-ce77d4356525")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -17958,7 +17515,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17974,7 +17531,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 283.3624 0)
 			(effects
 				(font
@@ -17982,7 +17539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 283.21 0)
 			(effects
 				(font
@@ -18014,6 +17571,9 @@
 		(pin "2"
 			(uuid "4b6c6ad7-4b31-4dea-852a-de6567f8360a")
 		)
+		(pin "3"
+			(uuid "758585f9-d2c6-4c51-a222-e94cf89c23cd")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18023,76 +17583,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48ca15")
-		(property "Reference" "D39"
-			(at 107.442 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9217c270-b008-4b1f-8263-ec783ee0bdde")
-		)
-		(pin "2"
-			(uuid "696cf336-d584-4f7c-b355-6feae83d22c2")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D39")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18108,7 +17604,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 283.3624 0)
 			(effects
 				(font
@@ -18116,7 +17612,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 283.21 0)
 			(effects
 				(font
@@ -18148,6 +17644,9 @@
 		(pin "2"
 			(uuid "29a267d1-7276-4ce8-83ed-a6c0e8e8682d")
 		)
+		(pin "3"
+			(uuid "afa1ea72-dca8-41c8-8fab-ba8455c34e9f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18157,76 +17656,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48ca21")
-		(property "Reference" "D41"
-			(at 140.462 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "590a0e6f-a826-499e-946a-c02fe63786d1")
-		)
-		(pin "2"
-			(uuid "77b091ca-0fcb-4d14-a17d-2153922a2f28")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D41")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 288.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18242,7 +17677,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 283.3624 0)
 			(effects
 				(font
@@ -18250,7 +17685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 283.21 0)
 			(effects
 				(font
@@ -18282,6 +17717,9 @@
 		(pin "2"
 			(uuid "3508d94e-63a3-434a-918e-d7bd0215dbbd")
 		)
+		(pin "3"
+			(uuid "19a4dc9a-a849-423e-ac4b-cc03746463cf")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18291,144 +17729,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 292.1 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f48ca2d")
-		(property "Reference" "D40"
-			(at 123.952 290.9316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 293.243 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 292.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6010d1b6-4619-44dd-9830-edfddcb641e3")
-		)
-		(pin "2"
-			(uuid "74641501-1cd8-4af8-b443-48520cf80f67")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D40")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f4927c5")
-		(property "Reference" "D43"
-			(at 74.422 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0518094a-68a9-4839-af6f-d93122f6942f")
-		)
-		(pin "2"
-			(uuid "c8d954e4-7af4-4996-9683-c74501a3fa88")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18444,7 +17754,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 302.4124 0)
 			(effects
 				(font
@@ -18452,7 +17762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 302.26 0)
 			(effects
 				(font
@@ -18484,6 +17794,9 @@
 		(pin "2"
 			(uuid "8d268a5c-023c-41da-911c-97461490d85a")
 		)
+		(pin "3"
+			(uuid "155d30f7-7f44-4f7a-8a96-6cb0d84b23d4")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18493,76 +17806,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f4927d1")
-		(property "Reference" "D44"
-			(at 90.932 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6593acb3-7380-4d31-8072-201495ded58b")
-		)
-		(pin "2"
-			(uuid "6730f447-3b52-45fc-913d-ccabb6ba3a17")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D44")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18578,7 +17827,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 302.4124 0)
 			(effects
 				(font
@@ -18586,7 +17835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 302.26 0)
 			(effects
 				(font
@@ -18618,6 +17867,9 @@
 		(pin "2"
 			(uuid "e2a098e7-6bab-4a7e-ba97-191f6bb4ff53")
 		)
+		(pin "3"
+			(uuid "821e3679-51bd-4944-a688-1fb0da148697")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18627,76 +17879,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f4927dd")
-		(property "Reference" "D42"
-			(at 57.912 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1db58f04-4b3d-4e47-92ad-b98dd1e59deb")
-		)
-		(pin "2"
-			(uuid "7f0f909e-72c5-4efb-a8e7-fae41368b974")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D42")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18712,7 +17900,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 302.4124 0)
 			(effects
 				(font
@@ -18720,7 +17908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 302.26 0)
 			(effects
 				(font
@@ -18752,6 +17940,9 @@
 		(pin "2"
 			(uuid "7bcc4c6c-2b0d-43b7-acc0-0ecba03ea8e5")
 		)
+		(pin "3"
+			(uuid "53b7ea90-5cf3-47c5-a4cc-e16b81a14bf9")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18762,7 +17953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18778,7 +17969,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 302.4124 0)
 			(effects
 				(font
@@ -18786,7 +17977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 302.26 0)
 			(effects
 				(font
@@ -18818,6 +18009,9 @@
 		(pin "2"
 			(uuid "fe0ced78-83b9-49b8-89b2-56ee0ee95b55")
 		)
+		(pin "3"
+			(uuid "e3080bbf-333d-4539-a956-e27f600478aa")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18827,76 +18021,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f4927ef")
-		(property "Reference" "D45"
-			(at 107.442 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9caca96-fe87-497e-b55f-1c8889c39f47")
-		)
-		(pin "2"
-			(uuid "7a22b4ab-0bb7-4e57-b90d-1d3a16613d5c")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D45")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18912,7 +18042,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 302.4124 0)
 			(effects
 				(font
@@ -18920,7 +18050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 302.26 0)
 			(effects
 				(font
@@ -18952,6 +18082,9 @@
 		(pin "2"
 			(uuid "01a2cc05-c1de-4c2d-9f06-c59fc0188e5e")
 		)
+		(pin "3"
+			(uuid "c33b6728-4f33-4ac8-9544-03f0a77f3369")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -18961,76 +18094,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f4927fb")
-		(property "Reference" "D47"
-			(at 140.462 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "37ee6b9f-be70-41dc-8eab-f19f6d01d425")
-		)
-		(pin "2"
-			(uuid "0487d32d-7917-4f0a-b64c-1061d9b082ed")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D47")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 307.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19046,7 +18115,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 302.4124 0)
 			(effects
 				(font
@@ -19054,7 +18123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 302.26 0)
 			(effects
 				(font
@@ -19086,6 +18155,9 @@
 		(pin "2"
 			(uuid "587702cd-42eb-4b3b-81e0-179a8709a5d3")
 		)
+		(pin "3"
+			(uuid "afc9c68e-8ad8-4da6-87a4-bacdf0b5e559")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19095,144 +18167,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 311.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f492807")
-		(property "Reference" "D46"
-			(at 123.952 309.9816 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 312.293 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 311.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "356db315-799b-44b8-aeb9-3a755b311bd3")
-		)
-		(pin "2"
-			(uuid "8f2a0248-a45e-4cdc-87c0-e36f6e90388d")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D46")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a237")
-		(property "Reference" "D49"
-			(at 74.422 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8aef66a9-334e-4c15-acd8-aa3981c9bede")
-		)
-		(pin "2"
-			(uuid "f7969f5a-3d44-4c05-9627-38cd4bd3d66b")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19248,7 +18192,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 320.1924 0)
 			(effects
 				(font
@@ -19256,7 +18200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 320.04 0)
 			(effects
 				(font
@@ -19288,6 +18232,9 @@
 		(pin "2"
 			(uuid "858d3d51-be54-444e-b2ff-cb9baf3cf4f3")
 		)
+		(pin "3"
+			(uuid "92cf5cfc-4fb1-4675-9fc0-07ec86b5b30b")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19297,76 +18244,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a243")
-		(property "Reference" "D50"
-			(at 90.932 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e86150ac-70a3-4aa8-9587-bd09711517d9")
-		)
-		(pin "2"
-			(uuid "519e33f8-984a-404e-84b5-84c73eb50795")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D50")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19382,7 +18265,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 320.1924 0)
 			(effects
 				(font
@@ -19390,7 +18273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 320.04 0)
 			(effects
 				(font
@@ -19422,6 +18305,9 @@
 		(pin "2"
 			(uuid "8c9e8061-3766-4d5c-81f5-b62b5a562597")
 		)
+		(pin "3"
+			(uuid "8c87d708-8f61-4399-a416-e2837629e3fa")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19431,76 +18317,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a24f")
-		(property "Reference" "D48"
-			(at 57.912 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "01178f9e-b12b-4a9c-b1a8-c8cd5122e145")
-		)
-		(pin "2"
-			(uuid "12432361-f352-4e03-98df-ca9fc57ba292")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D48")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19516,7 +18338,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 320.1924 0)
 			(effects
 				(font
@@ -19524,7 +18346,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 320.04 0)
 			(effects
 				(font
@@ -19556,6 +18378,9 @@
 		(pin "2"
 			(uuid "931572fb-d914-4be0-865b-f2d7bddc5741")
 		)
+		(pin "3"
+			(uuid "2b1a4a50-a36f-48eb-8c97-ba6660399787")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19566,7 +18391,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19582,7 +18407,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 320.1924 0)
 			(effects
 				(font
@@ -19590,7 +18415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 320.04 0)
 			(effects
 				(font
@@ -19622,6 +18447,9 @@
 		(pin "2"
 			(uuid "33922b8a-763a-4b71-a492-3285c871026d")
 		)
+		(pin "3"
+			(uuid "62fb72cf-0188-4ebc-b183-46cf1bba6fd4")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19631,76 +18459,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a261")
-		(property "Reference" "D51"
-			(at 107.442 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c035207c-4e7d-4276-9982-8fdf899740c0")
-		)
-		(pin "2"
-			(uuid "0a5e04e9-beaf-4d6b-9b48-18a2afe5ad40")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D51")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19716,7 +18480,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 320.1924 0)
 			(effects
 				(font
@@ -19724,7 +18488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 320.04 0)
 			(effects
 				(font
@@ -19756,6 +18520,9 @@
 		(pin "2"
 			(uuid "4216a4f8-89ac-43db-9562-e422114f284a")
 		)
+		(pin "3"
+			(uuid "339bad27-efde-43b1-8483-79df232af79f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19765,76 +18532,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a26d")
-		(property "Reference" "D53"
-			(at 140.462 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db186eee-b8e1-432c-9bc6-edce4a55b17d")
-		)
-		(pin "2"
-			(uuid "306abaf3-ebdb-426d-89ed-ec1c4efaa271")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D53")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 325.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19850,7 +18553,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 320.1924 0)
 			(effects
 				(font
@@ -19858,7 +18561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 320.04 0)
 			(effects
 				(font
@@ -19890,6 +18593,9 @@
 		(pin "2"
 			(uuid "43b5efad-6c36-4965-b43a-157f66623f9e")
 		)
+		(pin "3"
+			(uuid "00f0de3a-31fa-4f79-bdd0-768512b5ee4a")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -19899,144 +18605,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 328.93 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49a279")
-		(property "Reference" "D52"
-			(at 123.952 327.7616 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 330.073 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "618275aa-27b0-428c-8a93-b463750c1d4f")
-		)
-		(pin "2"
-			(uuid "82b7a3c2-2c01-4976-a6a6-c5ae37ae59a1")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D52")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 346.71 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49df4b")
-		(property "Reference" "D55"
-			(at 74.422 345.5416 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 347.853 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2008cbab-e6e7-441d-b354-6ea16aac0781")
-		)
-		(pin "2"
-			(uuid "e48cb8be-8803-47f3-9195-c512022f1c68")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20052,7 +18630,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 337.9724 0)
 			(effects
 				(font
@@ -20060,7 +18638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 337.82 0)
 			(effects
 				(font
@@ -20092,6 +18670,9 @@
 		(pin "2"
 			(uuid "af2052c9-d6f8-4bf7-998a-e6f8c050abbb")
 		)
+		(pin "3"
+			(uuid "13d6951f-db60-461d-87e6-e23cc0c2434f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20101,76 +18682,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 346.71 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49df57")
-		(property "Reference" "D56"
-			(at 90.932 345.5416 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 347.853 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea29b59e-7b43-4166-be12-4e532c4720fd")
-		)
-		(pin "2"
-			(uuid "c3fb47f5-0605-4b44-b46b-afe64d170c6a")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D56")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20186,7 +18703,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 337.9724 0)
 			(effects
 				(font
@@ -20194,7 +18711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 337.82 0)
 			(effects
 				(font
@@ -20226,6 +18743,9 @@
 		(pin "2"
 			(uuid "9d5188d8-0072-4489-8b1b-e43766e48f69")
 		)
+		(pin "3"
+			(uuid "505a0430-393e-4fd9-ad58-bd2b48c655a1")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20235,76 +18755,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 346.71 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49df63")
-		(property "Reference" "D54"
-			(at 57.912 345.5416 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 347.853 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c601125f-9dbc-4ab5-bf5a-66a6d24d5985")
-		)
-		(pin "2"
-			(uuid "d229490e-67f9-4ec8-aae3-875abaa740de")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D54")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20320,7 +18776,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 337.9724 0)
 			(effects
 				(font
@@ -20328,7 +18784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 337.82 0)
 			(effects
 				(font
@@ -20360,6 +18816,9 @@
 		(pin "2"
 			(uuid "3d406cae-55ea-4efe-b618-88dd63346306")
 		)
+		(pin "3"
+			(uuid "25295abc-00c0-4b73-abfb-2e217b3cb9f6")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20370,7 +18829,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20386,7 +18845,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 337.9724 0)
 			(effects
 				(font
@@ -20394,7 +18853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 337.82 0)
 			(effects
 				(font
@@ -20426,6 +18885,9 @@
 		(pin "2"
 			(uuid "8affdcd0-e37b-47a0-b96a-6aba8291dede")
 		)
+		(pin "3"
+			(uuid "40ecc2da-9812-4a71-b8aa-62acabb73518")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20435,76 +18897,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 346.71 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49df75")
-		(property "Reference" "D57"
-			(at 107.442 345.5416 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 347.853 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91d98a56-d49c-45c5-8bec-80f617ac1860")
-		)
-		(pin "2"
-			(uuid "5dafa90c-e9aa-4035-ba68-9c6caae09316")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D57")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20520,7 +18918,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 337.9724 0)
 			(effects
 				(font
@@ -20528,7 +18926,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 337.82 0)
 			(effects
 				(font
@@ -20560,6 +18958,9 @@
 		(pin "2"
 			(uuid "2a523f72-d38b-4726-9a4d-5c488f2f66f2")
 		)
+		(pin "3"
+			(uuid "dad84490-7424-43b5-80e9-4a9ce34c3b2c")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20569,144 +18970,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 346.71 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f49df8d")
-		(property "Reference" "D58"
-			(at 123.952 345.5416 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 347.853 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 346.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d6e70fe-15b5-4300-b407-95e5c2a8238b")
-		)
-		(pin "2"
-			(uuid "0cffc214-be73-4f47-bf8e-0bd1b8a71dae")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D58")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c22")
-		(property "Reference" "D2"
-			(at 74.422 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7af5d6f5-5b2d-4864-9a63-8fff1a5a2fbe")
-		)
-		(pin "2"
-			(uuid "4d176f7d-45c5-4af6-8777-4fd0bddebffe")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20722,7 +18995,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 62.3824 0)
 			(effects
 				(font
@@ -20730,7 +19003,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 62.23 0)
 			(effects
 				(font
@@ -20762,6 +19035,9 @@
 		(pin "2"
 			(uuid "ed282484-035e-4748-aa7d-00b74bfa5249")
 		)
+		(pin "3"
+			(uuid "38fa4169-4224-44c9-828b-29f1b80fd5e0")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20771,76 +19047,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c36")
-		(property "Reference" "D3"
-			(at 90.932 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "355271b3-cfc5-4912-bf98-96fb3a1d8ad9")
-		)
-		(pin "2"
-			(uuid "887402e2-c469-4bde-b095-8fb97a20a09b")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D3")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20856,7 +19068,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 62.3824 0)
 			(effects
 				(font
@@ -20864,7 +19076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 62.23 0)
 			(effects
 				(font
@@ -20896,6 +19108,9 @@
 		(pin "2"
 			(uuid "c2d05815-86d9-4059-a126-fd5c7c32488c")
 		)
+		(pin "3"
+			(uuid "ca2ba25b-d9bb-4da7-973a-b18aa456e738")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -20905,76 +19120,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c4a")
-		(property "Reference" "D1"
-			(at 57.912 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67152225-11c8-44fc-bf75-704fd3443ae0")
-		)
-		(pin "2"
-			(uuid "9ffad1db-207f-49e4-93c6-c4675a19b294")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D1")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20990,7 +19141,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 62.3824 0)
 			(effects
 				(font
@@ -20998,7 +19149,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 62.23 0)
 			(effects
 				(font
@@ -21030,6 +19181,9 @@
 		(pin "2"
 			(uuid "f5052057-7013-41bb-af35-9b0309716866")
 		)
+		(pin "3"
+			(uuid "9cf045a4-cab9-4654-91ad-ee68cda5c0e0")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21040,7 +19194,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21056,7 +19210,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 62.3824 0)
 			(effects
 				(font
@@ -21064,7 +19218,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 62.23 0)
 			(effects
 				(font
@@ -21096,6 +19250,9 @@
 		(pin "2"
 			(uuid "52cbb8b8-78ae-436b-b2d4-09925e5d25fc")
 		)
+		(pin "3"
+			(uuid "4c85f85d-793f-4fe3-804e-5527d8e129ed")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21105,76 +19262,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c68")
-		(property "Reference" "D4"
-			(at 107.442 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ba06dfe-9bfd-4d8f-915b-51edddbcd4d9")
-		)
-		(pin "2"
-			(uuid "e26252e8-aebf-4239-b2a4-2d79bd55beca")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D4")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21190,7 +19283,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 62.3824 0)
 			(effects
 				(font
@@ -21198,7 +19291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 62.23 0)
 			(effects
 				(font
@@ -21230,6 +19323,9 @@
 		(pin "2"
 			(uuid "c9a5ca26-118b-4f5b-aa9a-4bd243f34866")
 		)
+		(pin "3"
+			(uuid "20f335ac-29d5-449b-bc49-95cc499a0453")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21239,76 +19335,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c7c")
-		(property "Reference" "D6"
-			(at 140.462 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f8120307-659a-46f8-999f-3a6bd0861fe9")
-		)
-		(pin "2"
-			(uuid "aa403208-d76e-41a6-8933-feeceac0fd7e")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D6")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21324,7 +19356,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 62.3824 0)
 			(effects
 				(font
@@ -21332,7 +19364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 62.23 0)
 			(effects
 				(font
@@ -21364,6 +19396,9 @@
 		(pin "2"
 			(uuid "f5f21048-1fec-4f69-971a-2714fbe1dd97")
 		)
+		(pin "3"
+			(uuid "3fcbce59-50d8-409c-b227-ce1784192eaa")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21373,144 +19408,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c90")
-		(property "Reference" "D5"
-			(at 123.952 69.9516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 72.263 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9429ae6-dc8e-45ca-a395-83077ba42ecb")
-		)
-		(pin "2"
-			(uuid "38567d5f-36b4-4f8e-8078-d86ecdf66b71")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D5")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507c9a")
-		(property "Reference" "D8"
-			(at 74.422 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59c934d3-d27e-4b1e-93fc-6cbcecbeb7b3")
-		)
-		(pin "2"
-			(uuid "6d6c0b79-ca7a-452b-ba9a-c2a044444bde")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21526,7 +19433,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 81.4324 0)
 			(effects
 				(font
@@ -21534,7 +19441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 81.28 0)
 			(effects
 				(font
@@ -21566,6 +19473,9 @@
 		(pin "2"
 			(uuid "c240d5b7-3032-4395-969e-c2a45c51168f")
 		)
+		(pin "3"
+			(uuid "7d0e47fb-7d7d-45ac-8830-feafcf6f7237")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21575,76 +19485,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507cae")
-		(property "Reference" "D9"
-			(at 90.932 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e94a7f64-cf09-455f-b70b-94d43c7251db")
-		)
-		(pin "2"
-			(uuid "5a549ea7-8425-4ef4-a695-8f680d64b7d6")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D9")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21660,7 +19506,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 81.4324 0)
 			(effects
 				(font
@@ -21668,7 +19514,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 81.28 0)
 			(effects
 				(font
@@ -21700,6 +19546,9 @@
 		(pin "2"
 			(uuid "0ffa2440-8afa-45c2-8ea5-77ef7306a349")
 		)
+		(pin "3"
+			(uuid "fa8bc610-808d-4918-86c1-e1e72f98051e")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21709,76 +19558,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507cc2")
-		(property "Reference" "D7"
-			(at 57.912 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f454a37d-69be-4604-8521-7a3392e09312")
-		)
-		(pin "2"
-			(uuid "01ff934e-4257-4c8a-921c-49966819f110")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D7")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21794,7 +19579,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 81.4324 0)
 			(effects
 				(font
@@ -21802,7 +19587,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 81.28 0)
 			(effects
 				(font
@@ -21834,6 +19619,9 @@
 		(pin "2"
 			(uuid "6753e93a-1261-4bf3-be26-2530764b0933")
 		)
+		(pin "3"
+			(uuid "d5f0424e-8251-4e86-965f-0c4afe7f4811")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21844,7 +19632,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21860,7 +19648,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 81.4324 0)
 			(effects
 				(font
@@ -21868,7 +19656,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 81.28 0)
 			(effects
 				(font
@@ -21900,6 +19688,9 @@
 		(pin "2"
 			(uuid "58ff10fc-40e1-474d-a1cc-3bc93ff8ade5")
 		)
+		(pin "3"
+			(uuid "5b6fd0b3-90fb-44f9-a2dd-1e06517681a5")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -21909,76 +19700,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507ce0")
-		(property "Reference" "D10"
-			(at 107.442 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed7981a3-f679-4edf-9abd-26ab7996330a")
-		)
-		(pin "2"
-			(uuid "aab2c7fa-e1e2-4a92-bb7c-318cb72662ce")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D10")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21994,7 +19721,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 81.4324 0)
 			(effects
 				(font
@@ -22002,7 +19729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 81.28 0)
 			(effects
 				(font
@@ -22034,6 +19761,9 @@
 		(pin "2"
 			(uuid "97000c3a-25af-4a6e-b236-0ba9643f4cb8")
 		)
+		(pin "3"
+			(uuid "f9eec6f4-d61c-4a4e-a588-5f5c86b88bef")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22043,76 +19773,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507cf4")
-		(property "Reference" "D12"
-			(at 140.462 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47fd647c-45c5-40bc-a152-9ffde1b7cc73")
-		)
-		(pin "2"
-			(uuid "ceaced83-d431-4e4b-bcf1-d067c68fecbc")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D12")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22128,7 +19794,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 81.4324 0)
 			(effects
 				(font
@@ -22136,7 +19802,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 81.28 0)
 			(effects
 				(font
@@ -22168,6 +19834,9 @@
 		(pin "2"
 			(uuid "e68cc4e0-cebd-49c7-8a4d-1b5fca251cbc")
 		)
+		(pin "3"
+			(uuid "c79e0189-d586-4dec-97b0-7d1e296b9b37")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22177,144 +19846,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 90.17 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d08")
-		(property "Reference" "D11"
-			(at 123.952 89.0016 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 91.313 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e6849ff-159e-45d7-9aa1-e99700864632")
-		)
-		(pin "2"
-			(uuid "6ae00c32-169e-44e2-9ae3-9c765e0354ce")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D11")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d12")
-		(property "Reference" "D14"
-			(at 74.422 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e386cdb-2f07-4156-b4ba-a0fc3a3baa9d")
-		)
-		(pin "2"
-			(uuid "94551880-9173-419c-afee-d537956ba74a")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22330,7 +19871,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 100.4824 0)
 			(effects
 				(font
@@ -22338,7 +19879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 100.33 0)
 			(effects
 				(font
@@ -22370,6 +19911,9 @@
 		(pin "2"
 			(uuid "3f25e818-bb8a-4d83-94e8-e61093898069")
 		)
+		(pin "3"
+			(uuid "38287575-302a-4e57-85c4-3a654f048770")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22379,76 +19923,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d26")
-		(property "Reference" "D15"
-			(at 90.932 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf9ba553-03e9-40ed-a5d0-648aafab3fd0")
-		)
-		(pin "2"
-			(uuid "ea41d001-7d90-4239-8350-61dd1c39866e")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D15")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22464,7 +19944,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 100.4824 0)
 			(effects
 				(font
@@ -22472,7 +19952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 100.33 0)
 			(effects
 				(font
@@ -22504,6 +19984,9 @@
 		(pin "2"
 			(uuid "9cdd6322-b8b7-48d2-a95c-ee8e75f7bbff")
 		)
+		(pin "3"
+			(uuid "abd6e265-631a-422a-b116-236bf26e3f9d")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22513,76 +19996,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d3a")
-		(property "Reference" "D13"
-			(at 57.912 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "03a15abc-b03e-404e-a88e-a2e2ca35c592")
-		)
-		(pin "2"
-			(uuid "ca703666-fa1b-4043-a972-85084256514d")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D13")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22598,7 +20017,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 100.4824 0)
 			(effects
 				(font
@@ -22606,7 +20025,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 100.33 0)
 			(effects
 				(font
@@ -22638,6 +20057,9 @@
 		(pin "2"
 			(uuid "9d4e15c6-113e-4df4-9dfc-eafe5ed19773")
 		)
+		(pin "3"
+			(uuid "d79e65e2-29f7-486c-9da1-bccc3132776f")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22648,7 +20070,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22664,7 +20086,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 100.4824 0)
 			(effects
 				(font
@@ -22672,7 +20094,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 100.33 0)
 			(effects
 				(font
@@ -22704,6 +20126,9 @@
 		(pin "2"
 			(uuid "5bcda67a-f595-489e-9422-5ad0a16f425f")
 		)
+		(pin "3"
+			(uuid "5b4f9c5d-d6da-4f40-98b2-e21ca044e1fe")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22713,76 +20138,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d58")
-		(property "Reference" "D16"
-			(at 107.442 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6e83b58-2ad8-4b40-982b-5f7fa8586c64")
-		)
-		(pin "2"
-			(uuid "c173d1b4-3fde-4862-a503-3f8aa8a8fa15")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D16")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22798,7 +20159,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 100.4824 0)
 			(effects
 				(font
@@ -22806,7 +20167,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 100.33 0)
 			(effects
 				(font
@@ -22838,6 +20199,9 @@
 		(pin "2"
 			(uuid "7b92ef8f-c0f8-4073-99ad-07ce6cd20083")
 		)
+		(pin "3"
+			(uuid "247a117c-92a4-41b8-8d41-f5c624b72092")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22847,76 +20211,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d6c")
-		(property "Reference" "D18"
-			(at 140.462 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e91fc37e-5b1f-417a-9523-655eb4d4ec93")
-		)
-		(pin "2"
-			(uuid "64481b42-35b9-4d5f-8891-1863e63a3ddb")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D18")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22932,7 +20232,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 100.4824 0)
 			(effects
 				(font
@@ -22940,7 +20240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 100.33 0)
 			(effects
 				(font
@@ -22972,6 +20272,9 @@
 		(pin "2"
 			(uuid "1ecab47a-52a8-4883-9b4d-be71c1b41a75")
 		)
+		(pin "3"
+			(uuid "75dfdcb6-11ed-48ca-b46e-582d28bcb993")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -22981,144 +20284,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d80")
-		(property "Reference" "D17"
-			(at 123.952 108.0516 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 110.363 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "85855053-31e5-47b6-bc7f-25bd0be47b22")
-		)
-		(pin "2"
-			(uuid "d8b01760-70e5-462d-8ef6-4c69d4604dec")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D17")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 72.39 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d8a")
-		(property "Reference" "D20"
-			(at 74.422 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9cf9e3b0-1837-4255-ad03-23363966d8c0")
-		)
-		(pin "2"
-			(uuid "0cc4ed39-61e1-4047-8123-dfdafe37489f")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23134,7 +20309,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 118.2624 0)
 			(effects
 				(font
@@ -23142,7 +20317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 118.11 0)
 			(effects
 				(font
@@ -23174,6 +20349,9 @@
 		(pin "2"
 			(uuid "b4aab2be-ce2e-4e03-9c71-1f32ee83cd53")
 		)
+		(pin "3"
+			(uuid "99873888-d9eb-413b-8327-bf105e9d2490")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23183,76 +20361,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 88.9 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507d9e")
-		(property "Reference" "D21"
-			(at 90.932 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98f926e5-3c2a-4f5c-9c9e-328419563f3a")
-		)
-		(pin "2"
-			(uuid "e58233a4-d9dd-42bd-b774-a18e33e8e217")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D21")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23268,7 +20382,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 118.2624 0)
 			(effects
 				(font
@@ -23276,7 +20390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 118.11 0)
 			(effects
 				(font
@@ -23308,6 +20422,9 @@
 		(pin "2"
 			(uuid "8751390a-1e36-4bdc-b854-2db20e3329d6")
 		)
+		(pin "3"
+			(uuid "ef46c623-df02-4af6-a5ee-32bdb5fb1347")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23317,76 +20434,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 55.88 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507db2")
-		(property "Reference" "D19"
-			(at 57.912 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 57.912 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00c13f0f-caf7-4e38-9882-980b52486822")
-		)
-		(pin "2"
-			(uuid "0d60e5ea-5557-4036-bdb9-d93c707b272a")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D19")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 50.8 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23402,7 +20455,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 50.8 118.2624 0)
 			(effects
 				(font
@@ -23410,7 +20463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 50.8 118.11 0)
 			(effects
 				(font
@@ -23442,6 +20495,9 @@
 		(pin "2"
 			(uuid "a9c9e04b-3e16-42ae-95c2-746dadf8fa4e")
 		)
+		(pin "3"
+			(uuid "82c712a9-ea18-4df8-bd97-1b760fa49f44")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23452,7 +20508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23468,7 +20524,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 118.2624 0)
 			(effects
 				(font
@@ -23476,7 +20532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 118.11 0)
 			(effects
 				(font
@@ -23508,6 +20564,9 @@
 		(pin "2"
 			(uuid "dfd0a840-e60f-45cd-ba2d-beb7680746a2")
 		)
+		(pin "3"
+			(uuid "40ed358e-3fc2-46dc-95fc-ab7433afa0d8")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23517,76 +20576,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507dd0")
-		(property "Reference" "D22"
-			(at 107.442 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6b830dd-6a1d-495b-bbe4-44fad172677e")
-		)
-		(pin "2"
-			(uuid "f721fcf8-6de6-4e31-b52b-fac2231159ad")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D22")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23602,7 +20597,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 118.2624 0)
 			(effects
 				(font
@@ -23610,7 +20605,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 118.11 0)
 			(effects
 				(font
@@ -23642,6 +20637,9 @@
 		(pin "2"
 			(uuid "94bb02a9-9552-4caf-a263-8d945be9394f")
 		)
+		(pin "3"
+			(uuid "a3a7e801-b1b4-4606-933d-e44f83e0b197")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23651,76 +20649,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507de4")
-		(property "Reference" "D24"
-			(at 140.462 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e695152-e2e8-4e3e-ae0d-e572c0273ec7")
-		)
-		(pin "2"
-			(uuid "b2de89e8-123a-4b71-b15a-3c7b10feae20")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D24")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23736,7 +20670,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 118.2624 0)
 			(effects
 				(font
@@ -23744,7 +20678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 118.11 0)
 			(effects
 				(font
@@ -23776,6 +20710,9 @@
 		(pin "2"
 			(uuid "fc3fd9c2-f886-45b0-838c-a34daa00e0a0")
 		)
+		(pin "3"
+			(uuid "615ed54c-aa22-4652-af40-613e03718c24")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23785,144 +20722,16 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507df8")
-		(property "Reference" "D23"
-			(at 123.952 125.8316 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+	
 			)
 		)
-		(property "Value" "D"
-			(at 123.952 128.143 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24f71679-c148-40c4-a4d6-63e7b13f950b")
-		)
-		(pin "2"
-			(uuid "80ac26e7-4dd2-4d83-ac2a-80daee74dd95")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D23")
-					(unit 1)
-				)
+	)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 88.9 144.78 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507e02")
-		(property "Reference" "D26"
-			(at 90.932 143.6116 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 90.932 145.923 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ba7a0b7-906e-4002-b5e9-767f3ab98d39")
-		)
-		(pin "2"
-			(uuid "ddc1f21d-4c04-40f1-bcd6-58e2fff8cc60")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 83.82 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23938,7 +20747,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 83.82 136.0424 0)
 			(effects
 				(font
@@ -23946,7 +20755,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 83.82 135.89 0)
 			(effects
 				(font
@@ -23978,6 +20787,9 @@
 		(pin "2"
 			(uuid "1d88717c-261c-4198-ac9e-b2d71fd4c866")
 		)
+		(pin "3"
+			(uuid "deb0e191-5780-46a8-8528-0c4cc5126540")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -23987,76 +20799,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 105.41 144.78 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507e16")
-		(property "Reference" "D27"
-			(at 107.442 143.6116 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 107.442 145.923 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 105.41 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e02fb0d0-4933-41af-9329-8ce0686c854c")
-		)
-		(pin "2"
-			(uuid "de8bcd13-4280-43a2-b6a8-99797675480b")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D27")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 100.33 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24072,7 +20820,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 100.33 136.0424 0)
 			(effects
 				(font
@@ -24080,7 +20828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 100.33 135.89 0)
 			(effects
 				(font
@@ -24112,6 +20860,9 @@
 		(pin "2"
 			(uuid "0a869d8f-6f6d-4d00-83e0-d7cc9a4ed6e8")
 		)
+		(pin "3"
+			(uuid "4cc9f39f-2a02-48cb-a16c-1642c44f23f7")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -24121,76 +20872,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 72.39 144.78 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507e2a")
-		(property "Reference" "D25"
-			(at 74.422 143.6116 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 74.422 145.923 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 72.39 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.39 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef55d43a-c3a6-4ac6-b91e-dfb9ff5e772c")
-		)
-		(pin "2"
-			(uuid "cd951671-3db4-4a14-907e-a64bcee16ee2")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D25")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 67.31 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24206,7 +20893,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 67.31 136.0424 0)
 			(effects
 				(font
@@ -24214,7 +20901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 67.31 135.89 0)
 			(effects
 				(font
@@ -24246,6 +20933,9 @@
 		(pin "2"
 			(uuid "4d629e45-3aa3-46b9-8e90-1f7954fb011a")
 		)
+		(pin "3"
+			(uuid "005061ff-11ab-45e6-b2a6-1d4f9ff70dba")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -24256,7 +20946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 116.84 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24272,7 +20962,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 116.84 136.0424 0)
 			(effects
 				(font
@@ -24280,7 +20970,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 116.84 135.89 0)
 			(effects
 				(font
@@ -24312,6 +21002,9 @@
 		(pin "2"
 			(uuid "8e5c6562-5777-4e02-aef4-1a9008b03e05")
 		)
+		(pin "3"
+			(uuid "f1844628-6462-45ea-8089-4f854d7a4335")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -24321,76 +21014,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 144.78 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507e48")
-		(property "Reference" "D28"
-			(at 123.952 143.6116 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 123.952 145.923 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 121.92 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 121.92 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ab9aec4-05aa-4689-abc9-aa65522d3ad8")
-		)
-		(pin "2"
-			(uuid "f9558e23-9221-4b51-a19f-d9565718a50d")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D28")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "HE_footprints:DRV5053")
 		(at 133.35 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24406,7 +21035,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "DRV5053"
 			(at 133.35 136.0424 0)
 			(effects
 				(font
@@ -24414,7 +21043,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:MX_Socket"
+		(property "Footprint" "HE_footprints:DRV5053_MX"
 			(at 133.35 135.89 0)
 			(effects
 				(font
@@ -24446,6 +21075,9 @@
 		(pin "2"
 			(uuid "2f900bab-eebb-4636-bc93-a7ef8c647528")
 		)
+		(pin "3"
+			(uuid "502ec7c4-14b0-44b5-889a-080b51044862")
+		)
 		(instances
 			(project "Pro_V2"
 				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
@@ -24455,71 +21087,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D")
-		(at 138.43 144.78 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f507e5c")
-		(property "Reference" "D29"
-			(at 140.462 143.6116 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 140.462 145.923 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 138.43 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "068e08fd-61be-421d-83e3-9446cba736f8")
-		)
-		(pin "2"
-			(uuid "d62ca593-4c8b-42ae-a3df-304d2ae3be92")
-		)
-		(instances
-			(project "Pro_V2"
-				(path "/e4c6fdbb-fdc7-4ad4-a516-240d84cdc120"
-					(reference "D29")
-					(unit 1)
-				)
+	
 			)
 		)
 	)
@@ -27437,7 +24005,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:PJ-320"
+		(property "Footprint" "HE_footprints:USB_C_Interconnect"
 			(at 542.29 364.49 0)
 			(effects
 				(font
@@ -30871,7 +27439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "yuchi_kbd:PJ-320"
+		(property "Footprint" "HE_footprints:USB_C_Interconnect"
 			(at 539.75 186.69 0)
 			(effects
 				(font

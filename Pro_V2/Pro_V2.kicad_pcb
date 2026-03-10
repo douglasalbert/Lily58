@@ -356,7 +356,7 @@
 	(net 238 "Net-(C33-Pad2)")
 	(net 239 "Net-(C34-Pad2)")
 	(net 240 "LED_R")
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b89af")
 		(at 88.8 125.64)
@@ -697,7 +697,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8a09")
 		(at 107.9 120.94)
@@ -1038,7 +1038,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8abd")
 		(at 69.8 108.09)
@@ -1379,7 +1379,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8b17")
 		(at 126.95 100.54)
@@ -1720,7 +1720,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8b71")
 		(at 146 101.94)
@@ -2061,7 +2061,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8bcb")
 		(at 107.9 101.94)
@@ -2402,7 +2402,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8c25")
 		(at 126.9 119.64)
@@ -2743,7 +2743,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8c7f")
 		(at 165 104.34)
@@ -3084,7 +3084,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b8cd9")
 		(at 184.1 151.84)
@@ -3425,7 +3425,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9c36")
 		(at 69.8 127.14)
@@ -3766,7 +3766,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9e1c")
 		(at 146 159.14)
@@ -4107,7 +4107,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9e76")
 		(at 69.8 146.34)
@@ -4448,7 +4448,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9ed0")
 		(at 165 142.44)
@@ -4789,7 +4789,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9f2a")
 		(at 107.9 159.14)
@@ -5130,7 +5130,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9f84")
 		(at 146 140.04)
@@ -5471,7 +5471,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7b9fde")
 		(at 69.8 165.34)
@@ -5812,7 +5812,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba038")
 		(at 126.9 157.74)
@@ -6153,7 +6153,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba092")
 		(at 88.8 144.84)
@@ -6494,7 +6494,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba0ec")
 		(at 136.5 178.09)
@@ -6835,7 +6835,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba146")
 		(at 126.9 138.74)
@@ -7176,7 +7176,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba1a0")
 		(at 180.5 181.34 60)
@@ -7517,7 +7517,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba1fa")
 		(at 88.8 163.84)
@@ -7858,7 +7858,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba254")
 		(at 107.91 140.03)
@@ -8199,7 +8199,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba2ae")
 		(at 117.4 178.09)
@@ -8540,7 +8540,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba308")
 		(at 155.5 180.34)
@@ -8881,7 +8881,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba362")
 		(at 165 161.44)
@@ -9222,7 +9222,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba3bc")
 		(at 146 121.04)
@@ -9563,7 +9563,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f7ba416")
 		(at 165 123.44)
@@ -14162,7 +14162,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000601372f8")
 		(at 88.8 106.74)
@@ -14845,7 +14845,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe270")
 		(at 224.17 151.84)
@@ -15186,7 +15186,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe2ca")
 		(at 271.77 178.09)
@@ -15527,7 +15527,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe324")
 		(at 227.77 181.34 -60)
@@ -15868,7 +15868,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe37e")
 		(at 252.77 180.34)
@@ -16209,7 +16209,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe3d8")
 		(at 319.47 163.84)
@@ -16550,7 +16550,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe432")
 		(at 338.52 165.34)
@@ -16891,7 +16891,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe48c")
 		(at 319.47 125.64)
@@ -17232,7 +17232,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe4e6")
 		(at 300.37 140.04)
@@ -17573,7 +17573,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe540")
 		(at 262.27 159.14)
@@ -17914,7 +17914,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe59a")
 		(at 290.87 178.09)
@@ -18255,7 +18255,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe5f4")
 		(at 300.37 159.14)
@@ -18596,7 +18596,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe64e")
 		(at 319.47 144.84)
@@ -18937,7 +18937,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe6a8")
 		(at 338.47 146.34)
@@ -19278,7 +19278,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe702")
 		(at 243.27 161.39)
@@ -19619,7 +19619,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fe75c")
 		(at 281.37 157.74)
@@ -21496,7 +21496,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000621fffcb")
 		(at 319.47 106.74)
@@ -21837,7 +21837,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200025")
 		(at 338.47 108.24)
@@ -22178,7 +22178,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200151")
 		(at 338.47 127.14)
@@ -22825,7 +22825,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006220020b")
 		(at 262.27 140.04)
@@ -23166,7 +23166,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200265")
 		(at 243.27063 122.952916)
@@ -23507,7 +23507,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000622002bf")
 		(at 243.27 104.34)
@@ -23848,7 +23848,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200319")
 		(at 300.37 120.94)
@@ -24189,7 +24189,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200373")
 		(at 262.27 101.92)
@@ -24530,7 +24530,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000622003cd")
 		(at 281.32 100.34)
@@ -24871,7 +24871,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200427")
 		(at 300.37 101.94)
@@ -25212,7 +25212,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200481")
 		(at 243.27 142.44)
@@ -25553,7 +25553,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000622004db")
 		(at 262.27 121.04)
@@ -25894,7 +25894,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000062200535")
 		(at 281.37 119.64)
@@ -26235,7 +26235,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "yuchi_kbd:MX_Socket"
+	(footprint "HE_footprints:DRV5053_MX"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006220058f")
 		(at 281.37 138.74)
@@ -35253,7 +35253,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:PJ-320"
+	(footprint "HE_footprints:USB_C_Interconnect"
 		(layer "F.Cu")
 		(uuid "5e14c1a8-7e4d-4106-9180-6229f7fc13aa")
 		(at 208.9 99.4)
@@ -36077,7 +36077,7 @@
 			)
 		)
 	)
-	(footprint "yuchi_kbd:PJ-320"
+	(footprint "HE_footprints:USB_C_Interconnect"
 		(layer "F.Cu")
 		(uuid "67d928ee-dca4-4d65-8563-e1e21f2d8d56")
 		(at 199.3 99.4)
